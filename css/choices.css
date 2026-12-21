@@ -221,7 +221,7 @@
   bottom: 100%;
   margin-top: 0;
   margin-bottom: -1px;
-  border-radius: 0.25rem 0.25rem 0 0;
+  border-radius: 0.5rem 0.5rem 0 0;
 }
 .choices__list--dropdown .choices__list, .choices__list[aria-expanded] .choices__list {
   position: relative;
@@ -331,6 +331,10 @@
 
 .choices__placeholder {
   opacity: 0.5;
+}
+
+.section_menu-selector .choices:focus-visible {
+  outline: none;
 }
 
 /* =====  End of Choices  ====== */
